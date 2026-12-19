@@ -85,7 +85,7 @@ WaterTwin/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/indranimadugula/WaterTwin-Pharma-Wastewater-Digital-Twin.git
 cd WaterTwin-Pharma-Wastewater-Digital-Twin
 ```
 
@@ -107,20 +107,28 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-### 3. Run the backend
+### 3. Start the backend API
 
 ```bash
 uvicorn app:app --reload
 ```
 
-### 4. Run the frontend
+API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+### 4. Set up the frontend
+
+Open a second terminal in the project root and run:
 
 ```bash
-cd frontend
 npm install
 npm run dev
 ```
 
+Open the local URL displayed by Vite in your browser.
 ## 📊 Dataset Attribution
 
 The project uses the following original dataset:
