@@ -54,31 +54,31 @@ The project also includes an energy prediction model.
 
 ## 📂 Project Structure
 
-```text
 WaterTwin/
 │
-├── backend/
-│   ├── app.py
-│   ├── model.py
-│   ├── preprocessing.py
-│   ├── requirements.txt
-│   └── model files
+├── app.py
+├── model.py
+├── preprocessing.py
+├── requirements.txt
+├── wastewater_cod_model.pkl
+├── wastewater_energy_model.pkl
+├── cleaned_wastewater.csv
 │
-├── data/
-│   └── cleaned_wastewater.csv
+├── src/
+├── public/
+│   └── models/
+│       └── pharma_wastewater.glb
 │
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   │   └── pharma_wastewater.glb
-│   └── package.json
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+├── tailwind.config.js
+├── postcss.config.js
 │
-├── screenshots/
-├── README.md
-└── .gitignore
-```
-
-*The structure may be adjusted to match the final repository.*
+├── .env.example
+├── .gitignore
+└── README.md
 
 ## 🚀 Installation and Setup
 
