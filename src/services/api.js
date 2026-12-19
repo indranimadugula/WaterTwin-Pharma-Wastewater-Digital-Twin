@@ -84,29 +84,30 @@ export async function predictCOD(inputData) {
   }
 }
 
+
 /**
  * Check whether the FastAPI backend is running.
  */
 export async function checkBackendHealth() {
+  const endpoint = API_BASE_URL
+    ? `${API_BASE_URL}/`
+    : '/api/';
+
+  const controller = new AbortController();
+
+  const timeoutId = setTimeout(() => {
+    controller.abort();
+  }, 2000);
+
   try {
-    const endpoint = API_BASE_URL
-      ? `${API_BASE_URL}/`
-      : '/api/';
-
-    const controller = new AbortController();
-
-    const timeoutId = setTimeout(() => {
-      controller.abort();
-    }, 2000);
-
     const response = await fetch(endpoint, {
       signal: controller.signal
     });
 
-    clearTimeout(timeoutId);
-
     return response.ok;
   } catch {
     return false;
+  } finally {
+    clearTimeout(timeoutId);
   }
 }
