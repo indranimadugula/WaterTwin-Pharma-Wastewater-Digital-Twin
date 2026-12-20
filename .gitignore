@@ -26,3 +26,7 @@ dist/
 
 # Testing and cache
 .pytest_cache/
+.vite/
+coverage/
+*.tmp
+*.bak
