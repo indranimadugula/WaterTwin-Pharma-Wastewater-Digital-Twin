@@ -1,70 +1,95 @@
 # 💧 WaterTwin – Pharmaceutical Wastewater Digital Twin
 
-### AI-Powered Wastewater Quality Prediction and Monitoring
+### AI-Based Wastewater Quality Prediction and Digital Twin Visualization
+
+![Project Status](https://img.shields.io/badge/Status-In%20Progress-orange)
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green)
+![Backend](https://img.shields.io/badge/Backend-FastAPI-teal)
+![Frontend](https://img.shields.io/badge/Frontend-React-61DAFB)
 
 ## 📌 Project Overview
 
-WaterTwin is an AI-powered Pharmaceutical Wastewater Digital Twin designed to support wastewater quality monitoring and treatment.
+**WaterTwin** is an AI-powered Pharmaceutical Wastewater Digital Twin project being developed to support wastewater quality monitoring, prediction, and treatment planning.
 
-The project integrates Machine Learning, Python, FastAPI and 3D visualization to predict wastewater parameters and provide an interactive representation of a wastewater treatment system.
+The project combines Machine Learning, data processing, a FastAPI backend, a React frontend, and 3D visualization to represent a pharmaceutical wastewater treatment system.
+
+The long-term objective is to explore how intelligent prediction and digital twin technology can support the treatment of pharmaceutical wastewater and help produce cleaner water.
+
+> **Project Status:** In Progress – Development and integration of the machine learning models, backend API, frontend dashboard, and 3D visualization are ongoing.
 
 ## 🎯 Problem Statement
 
-Pharmaceutical wastewater contains pollutants that require careful monitoring and treatment. Traditional monitoring approaches can make it difficult to predict water quality changes efficiently.
+Pharmaceutical wastewater can contain pollutants that require careful monitoring and effective treatment before discharge or reuse.
 
-WaterTwin explores how Artificial Intelligence and Digital Twin technology can support wastewater monitoring and predictive analysis.
+Conventional monitoring approaches may not always provide predictive insights into changes in wastewater quality.
+
+WaterTwin explores the use of Artificial Intelligence and Digital Twin technology to support wastewater quality prediction and treatment-related decision-making.
 
 ## 💡 Proposed Solution
 
-WaterTwin combines:
-- Machine Learning for wastewater quality prediction.
+WaterTwin aims to combine the following components:
+
+- Machine Learning models for wastewater quality prediction.
 - Data preprocessing and analysis.
-- FastAPI backend for model predictions.
-- Interactive frontend dashboard.
-- 3D visualization of the pharmaceutical wastewater treatment system.
+- FastAPI backend for serving model predictions.
+- React-based dashboard for presenting information.
+- 3D visualization of a pharmaceutical wastewater treatment system.
 
-## 🛠️ Technologies Used
+## ⚙️ Current Features and Development
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, JavaScript |
-| Machine Learning | Scikit-learn, Random Forest |
-| Data Processing | Pandas, NumPy |
-| Backend | FastAPI, Pydantic |
-| Frontend | React, Vite, Tailwind CSS |
-| Visualization | 3D GLB Model |
+- COD (Chemical Oxygen Demand) prediction using a Random Forest model.
+- Preprocessed wastewater dataset for model development.
+- FastAPI-based prediction API.
+- Trained COD and energy prediction model files included in the repository.
+- React frontend project structure.
+- 3D wastewater treatment model in GLB format.
 
-## ⚙️ Key Features
-
-- COD (Chemical Oxygen Demand) prediction.
-- Wastewater parameter analysis.
-- Energy consumption prediction.
-- Machine Learning integration.
-- FastAPI-based prediction services.
-- Interactive dashboard.
-- 3D Digital Twin visualization.
+Some frontend and digital twin integration work is still under development.
 
 ## 🧠 Machine Learning
 
-The project uses Random Forest-based predictive modelling to estimate wastewater quality parameters.
+The project uses **Random Forest-based machine learning** for wastewater-related predictive analysis.
 
-The COD prediction model is trained using preprocessed wastewater data.
+Current model components include:
 
-The project also includes an energy prediction model.
+- **COD Prediction:** Estimates Chemical Oxygen Demand from wastewater input parameters.
+- **Energy Prediction:** An additional trained model included for energy consumption estimation.
+
+The models are developed using preprocessed wastewater data and Scikit-learn.
+
+Predictions are intended for project demonstration and experimentation. They are not a substitute for laboratory testing or certified wastewater treatment measurements.
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming Languages | Python, JavaScript |
+| Machine Learning | Scikit-learn, Random Forest |
+| Data Processing | Pandas, NumPy |
+| Backend | FastAPI, Uvicorn |
+| Frontend | React, Vite |
+| Styling | Tailwind CSS |
+| 3D Visualization | Three.js, React Three Fiber |
+| Model Storage | Joblib / Pickle model files |
 
 ## 📂 Project Structure
 
-WaterTwin/
+```text
+WaterTwin-Pharma-Wastewater-Digital-Twin/
 │
 ├── app.py
 ├── model.py
 ├── preprocessing.py
 ├── requirements.txt
+│
 ├── wastewater_cod_model.pkl
 ├── wastewater_energy_model.pkl
 ├── cleaned_wastewater.csv
 │
 ├── src/
+│   └── Frontend source files
+│
 ├── public/
 │   └── models/
 │       └── pharma_wastewater.glb
@@ -79,59 +104,91 @@ WaterTwin/
 ├── .env.example
 ├── .gitignore
 └── README.md
+```
 
 ## 🚀 Installation and Setup
 
-### 1. Clone the repository
+### Prerequisites
+
+Install the following before running the project:
+
+- Python 3.x
+- Node.js and npm
+- Git
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/indranimadugula/WaterTwin-Pharma-Wastewater-Digital-Twin.git
+```
+
+```bash
 cd WaterTwin-Pharma-Wastewater-Digital-Twin
 ```
 
-### 2. Set up the Python backend
+### 2. Set Up the Python Backend
+
+Create a virtual environment:
 
 ```bash
 python -m venv venv
 ```
 
-Activate the environment on Windows:
+Activate it in Windows PowerShell:
 
-```bash
-venv\Scripts\activate
+```powershell
+.\venv\Scripts\Activate.ps1
 ```
 
-Install dependencies:
+Install the Python dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Start the backend API
+### 3. Run the Backend API
+
+Start the FastAPI server:
 
 ```bash
-uvicorn app:app --reload
+python -m uvicorn app:app --reload
 ```
 
-API documentation:
+The backend will be available at:
+
+```text
+http://127.0.0.1:8000
+```
+
+Open the interactive API documentation:
 
 ```text
 http://127.0.0.1:8000/docs
 ```
 
-### 4. Set up the frontend
+### 4. Set Up and Run the Frontend
 
-Open a second terminal in the project root and run:
+Open a **second terminal** in the project root directory.
+
+Install the frontend dependencies:
 
 ```bash
 npm install
+```
+
+Start the Vite development server:
+
+```bash
 npm run dev
 ```
 
-Open the local URL displayed by Vite in your browser.
+Open the local URL displayed in the terminal.
+
+Keep the backend and frontend terminals running while testing the application.
+
 ## 📊 Dataset Attribution
 
-The project uses the following original dataset:
+This project uses the following dataset:
 
 **Full Scale Waste Water Treatment Plant Data**
 
@@ -139,9 +196,11 @@ The project uses the following original dataset:
 - Source: Kaggle
 - License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 
-Dataset: https://www.kaggle.com/datasets/d4rklucif3r/full-scale-waste-water-treatment-plant-data
+Dataset link:
 
-The original dataset was preprocessed and adapted for machine-learning experiments using Python.
+https://www.kaggle.com/datasets/d4rklucif3r/full-scale-waste-water-treatment-plant-data
+
+The dataset has been preprocessed and adapted for machine learning experiments.
 
 ## 👩‍💻 Project Team
 
@@ -149,16 +208,22 @@ Developed as a collaborative academic project by a team of six members.
 
 ## 🔮 Future Enhancements
 
-- Improved wastewater prediction accuracy.
-- Real-time monitoring integration.
-- Advanced treatment process simulation.
-- Enhanced 3D Digital Twin interaction.
-- Additional water quality prediction models.
+- Improve wastewater quality prediction performance.
+- Complete frontend dashboard integration.
+- Enhance interactive 3D Digital Twin visualization.
+- Integrate additional wastewater quality parameters.
+- Explore real-time monitoring capabilities.
+- Develop and evaluate treatment process simulation.
+- Investigate methods to support the production of cleaner water from pharmaceutical wastewater.
 
-## 📜 License
+## 📜 License and Attribution
 
-The project source code and original dataset are subject to their respective licensing terms. The adapted dataset retains the applicable CC BY-SA 4.0 obligations.
+The project source code and dataset are subject to their respective licensing terms.
+
+The adapted dataset retains the applicable CC BY-SA 4.0 obligations. Please refer to the original dataset license before redistributing the data.
 
 ---
 
-**WaterTwin – Intelligent Insights for Sustainable Water Management.** 💧
+**WaterTwin – Intelligent Insights for Sustainable Water Management. 💧**
+
+
