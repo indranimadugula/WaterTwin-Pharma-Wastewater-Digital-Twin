@@ -1,0 +1,31 @@
+# Backup folder
+frontend_backup/
+
+# Vite generated files
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+*.env
+!.env.example
+# General frontend dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Testing and temporary files
+.pytest_cache/
+coverage/
+*.tmp
+*.bak
+frontend/public/pharma_wastewater.glb
