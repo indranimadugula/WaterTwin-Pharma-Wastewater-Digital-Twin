@@ -1,0 +1,258 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================
+   THEME VARIABLES
+========================================= */
+
+:root {
+  color-scheme: dark;
+
+  --page-bg: #070b14;
+  --surface-bg: #0d1527;
+  --surface-gradient: linear-gradient(
+    135deg,
+    rgba(13, 21, 39, 0.85) 0%,
+    rgba(9, 14, 26, 0.95) 100%
+  );
+  --border-color: rgba(30, 45, 74, 0.8);
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --scroll-track: #070b14;
+  --scroll-thumb: #1e293b;
+}
+
+/* Light Theme */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --page-bg: #f1f5f9;
+  --surface-bg: #ffffff;
+  --surface-gradient: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(241, 245, 249, 0.98) 100%
+  );
+  --border-color: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --scroll-track: #f1f5f9;
+  --scroll-thumb: #94a3b8;
+}
+
+/* =========================================
+   BASE STYLING
+========================================= */
+
+@layer base {
+  body {
+    background-color: var(--page-bg);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+/* =========================================
+   GLASS PANEL
+========================================= */
+
+.glass-panel {
+  background: var(--surface-gradient);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.18);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.glass-panel-interactive {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-interactive:hover {
+  border-color: rgba(6, 182, 212, 0.4);
+  box-shadow: 0 10px 30px -10px rgba(6, 182, 212, 0.2);
+}
+
+/* =========================================
+   PIPE ANIMATION
+========================================= */
+
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+.flow-active {
+  stroke-dasharray: 8 4;
+  animation: flowDash 1.2s linear infinite;
+}
+
+/* =========================================
+   RADIAL GLOW EFFECTS
+========================================= */
+
+.glow-cyan-subtle {
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(6, 182, 212, 0.12) 0%,
+    transparent 70%
+  );
+}
+
+.glow-alert-subtle {
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(244, 63, 94, 0.12) 0%,
+    transparent 70%
+  );
+}
+
+/* =========================================
+   LIGHT MODE DASHBOARD OVERRIDES
+========================================= */
+
+/* Main dashboard background */
+.light-theme {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+/* Main dark backgrounds */
+.light-theme [class~="bg-[#070b14]"],
+.light-theme [class~="bg-[#050811]"],
+.light-theme [class~="bg-twin-bg"],
+.light-theme [class~="bg-twin-surface"] {
+  background-color: #ffffff !important;
+}
+
+/* Slate dark backgrounds */
+.light-theme [class*="bg-slate-950"],
+.light-theme [class*="bg-slate-900"],
+.light-theme [class*="bg-slate-800"] {
+  background-color: #eaf1f8 !important;
+}
+
+/* Text colors */
+.light-theme [class~="text-slate-100"],
+.light-theme [class~="text-slate-200"],
+.light-theme [class~="text-slate-300"] {
+  color: #1e293b !important;
+}
+
+.light-theme [class~="text-slate-400"],
+.light-theme [class~="text-slate-500"],
+.light-theme [class~="text-twin-textMuted"] {
+  color: #475569 !important;
+}
+
+/* Main headings */
+.light-theme h1.text-white,
+.light-theme h2.text-white,
+.light-theme h3.text-white {
+  color: #0f172a !important;
+}
+
+/* Borders */
+.light-theme [class*="border-twin-border"],
+.light-theme [class*="border-slate-800"],
+.light-theme [class*="border-slate-700"] {
+  border-color: #cbd5e1 !important;
+}
+
+/* Glass panel light appearance */
+.light-theme .glass-panel {
+  background: var(--surface-gradient);
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+
+/* Theme button */
+.light-theme button[class*="bg-slate-900"] {
+  color: #0f172a;
+}
+
+/* Light mode scrollbar */
+.light-theme ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.light-theme ::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}
+
+/* =========================================
+   SMOOTH THEME TRANSITION
+========================================= */
+
+body,
+header,
+main,
+section,
+footer,
+button {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* =========================================
+   LIGHT MODE - INPUT FIELD TEXT FIX
+========================================= */
+
+.light-theme input,
+.light-theme textarea,
+.light-theme select {
+  color: #0f172a !important;
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Input placeholder text */
+.light-theme input::placeholder,
+.light-theme textarea::placeholder {
+  color: #64748b !important;
+  opacity: 1;
+}
+
+/* Input labels */
+.light-theme label {
+  color: #334155;
+}
+
+/* Focus effect */
+.light-theme input:focus,
+.light-theme textarea:focus,
+.light-theme select:focus {
+  border-color: #06b6d4 !important;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.15);
+}
+
+
