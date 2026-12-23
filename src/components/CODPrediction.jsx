@@ -24,7 +24,7 @@ export default function CODPrediction({ onPredictionSuccess }) {
   const [predictionResult, setPredictionResult] = useState({
     predicted_cod: 729.77,
     unit: 'mg/L (dataset COD unit)',
-    model: 'Tuned Random Forest',
+    model: 'XGBoost',
     isLive: false,
     source: 'Trained Baseline Model'
   });
@@ -82,7 +82,7 @@ export default function CODPrediction({ onPredictionSuccess }) {
               AI COD Prediction Engine
             </h2>
             <p className="text-xs text-twin-textMuted">
-              Tuned Random Forest Regressor (R²: 0.727) estimating Chemical Oxygen Demand without physical latency
+              XGBoost Regressor (R²: 0.684) estimating Chemical Oxygen Demand without physical latency
             </p>
           </div>
         </div>

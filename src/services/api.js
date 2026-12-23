@@ -11,7 +11,7 @@
 const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 
 /**
- * Predict COD using the real FastAPI + Random Forest backend.
+ * Predict COD using the real FastAPI + XGBoost backend.
  */
 export async function predictCOD(inputData) {
   const startTime = performance.now();
@@ -70,7 +70,7 @@ export async function predictCOD(inputData) {
     return {
       predicted_cod: Number(data.predicted_cod),
       unit: data.unit || 'dataset COD unit',
-      model: data.model || 'Tuned Random Forest',
+      model: data.model || 'XGBoost',
       isLive: true,
       executionTimeMs: duration,
       source: 'FastAPI Backend (Live)'

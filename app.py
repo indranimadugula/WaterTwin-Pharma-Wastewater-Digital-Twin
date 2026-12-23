@@ -19,7 +19,7 @@ app = FastAPI(
 # 2. LOAD TRAINED COD MODEL
 # ==================================================
 
-model = joblib.load("wastewater_cod_model.pkl")
+model = joblib.load("wastewater_cod_xgboost_experimental.pkl")
 
 print("COD prediction model loaded successfully!")
 
@@ -64,7 +64,7 @@ def home():
     return {
         "project": "Pharmaceutical Wastewater Digital Twin",
         "message": "COD Prediction API is running",
-        "model": "Tuned Random Forest",
+        "model": "XGBoost",
         "target": "Chemical Oxygen Demand"
     }
 
@@ -142,5 +142,5 @@ def predict_cod(data: WastewaterData):
     return {
         "predicted_cod": round(predicted_cod, 2),
         "unit": "dataset COD unit",
-        "model": "Tuned Random Forest"
+        "model": "XGBoost",
     }

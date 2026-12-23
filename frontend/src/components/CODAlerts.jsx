@@ -225,7 +225,7 @@ export default function CODAlerts({ currentCOD = 729.77, onThresholdChange }) {
             </div>
             
             <p className="text-xs text-slate-300 leading-relaxed">
-              This system is an engineering simulation tool. The machine learning model (Tuned Random Forest) estimates 
+              This system is an engineering simulation tool. The machine learning model (XGBoost) estimates 
               <span className="text-white font-medium"> Chemical Oxygen Demand (COD)</span> to assist in continuous monitoring 
               and visualization of treatment dynamics toward cleaner treated water.
             </p>
@@ -239,7 +239,7 @@ export default function CODAlerts({ currentCOD = 729.77, onThresholdChange }) {
 
           <div className="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-[10px] text-twin-textMuted font-mono">
             <span>Standard: Operational Monitoring Prototype</span>
-            <span className="text-slate-400">R² = 0.727</span>
+            <span className="text-slate-400">R² = 0.684</span>
           </div>
         </div>
 

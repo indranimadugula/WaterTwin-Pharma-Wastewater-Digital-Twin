@@ -232,7 +232,7 @@ best_r2 = r2_score(
 
 
 print("\n======================================")
-print("TUNED RANDOM FOREST RESULTS")
+print("XGBoost RESULTS")
 print("======================================")
 
 print("MAE:", best_mae)
@@ -250,7 +250,7 @@ print("======================================")
 
 print("Baseline Random Forest R2:", baseline_r2)
 
-print("Tuned Random Forest R2:", best_r2)
+print("XGBoost R2:", best_r2)
 
 print(
     "R2 Improvement:",

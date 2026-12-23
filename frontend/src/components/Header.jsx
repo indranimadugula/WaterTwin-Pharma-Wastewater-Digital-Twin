@@ -101,7 +101,7 @@ export default function Header({
               <Cpu className="w-3.5 h-3.5 text-cyan-400" />
               <span className="font-semibold">ML Model:</span>
               <span className="font-mono text-cyan-200">
-                Tuned Random Forest
+                XGBoost
               </span>
             </div>
 
@@ -110,7 +110,7 @@ export default function Header({
               <Activity className="w-3.5 h-3.5 text-indigo-400" />
               <span className="text-slate-400">R² Score:</span>
               <span className="font-mono font-bold text-white text-[13px]">
-                0.727
+                0.684
               </span>
             </div>
 

@@ -70,7 +70,7 @@ export async function predictCOD(inputData) {
     return {
       predicted_cod: Number(data.predicted_cod),
       unit: data.unit || 'dataset COD unit',
-      model: data.model || 'Tuned Random Forest',
+      model: data.model || 'XGBoost',
       isLive: true,
       executionTimeMs: duration,
       source: 'FastAPI Backend (Live)'
