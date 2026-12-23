@@ -38,9 +38,8 @@ WaterTwin combines the following components:
 
 ## Current Features
 
-- COD (Chemical Oxygen Demand) prediction using an XGBoost model.
-- Comparison of Random Forest, Gradient Boosting, and XGBoost algorithms.
-- Preprocessed wastewater dataset for machine learning.
+- COD (Chemical Oxygen Demand) prediction using a XGBoost model.
+- Preprocessed wastewater dataset for model development.
 - FastAPI-based prediction API.
 - React frontend dashboard.
 - Interactive 3D wastewater treatment model using GLB format.
@@ -50,7 +49,7 @@ Predictions are intended for academic demonstration and experimentation. They ar
 
 ## Machine Learning – COD Prediction
 
-WaterTwin uses an **XGBoost Regressor** to predict Chemical Oxygen Demand (COD) in pharmaceutical wastewater.
+The project uses **XGBoost-based machine learning** for wastewater-related predictive analysis.
 
 ### Model Comparison
 
@@ -87,7 +86,7 @@ The XGBoost model is integrated with the WaterTwin frontend through the FastAPI 
 | Category | Technologies |
 |---|---|
 | Programming Languages | Python, JavaScript |
-| Machine Learning | XGBoost, Scikit-learn |
+| Machine Learning | Scikit-learn, XGBoost |
 | Data Processing | Pandas, NumPy |
 | Backend | FastAPI, Uvicorn |
 | Frontend | React, Vite |
